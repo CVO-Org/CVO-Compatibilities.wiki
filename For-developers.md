@@ -4,7 +4,7 @@ This page describes how to create compatibilities for certain mods.
 
 Compat creation most of the time involves editing and reading the game config. To make the job easier it is recommended to use the **Advanced Developer Tools** mod (you can get it on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2369477168))
 ## GreenMag
-### Making magazines compatible
+### Magazines compat
 To make magazines compatible all you have to do is to add those variables to the magazines config:
 * `greenmag_canSpeedLoad` (0, 1) - does the user get the speedlaoder bonuses when loading this magazine
 * `greenmag_needBelt` (0, 1) - does the magazine use belts (1) or bullets (0) for loading/unloading
