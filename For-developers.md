@@ -11,6 +11,8 @@ To make magazines compatible all you have to do is to add those variables to the
 * `greenmag_ammo` (STRING) - the classname of the ammo or a belt; used in advanced simulation mode
 * `greenmag_basicammo` (STRING) - same as `greenmag_ammo` but for basic simulation mode
 
+The `greenmag_ammo` and `greenmag_basicammo` can have the same value.
+
 **Example 1:**
 ```c++
 class rhs_30Rnd_545x39_7N6_AK : rhs_30Rnd_545x39_AK {
